@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: tomato;
+    color: white;
+  }
+  
+  .get-in {
+    font-size: 1.2rem;
+    text-align: justify;
+    color: white;
+    margin-bottom: 20px;
+  }
+  
+  .address,
+  .mail,
+  .phone {
+    padding: 5px;
+  }
+  
+  .social-media h3 {
+    padding: 20px;
+    color: white;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  
+  .touch-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .touch {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: tomato;
+    flex-wrap: wrap;
+  }
+  
+  .cont-content {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    flex-direction: column;
+    width: 40%;
+  }
+  
+  .contact-container {
+    padding: 20px;
+    background-color: rgba(255, 99, 71, 0.9); /* Slight transparency for better contrast */
+    margin: 20px auto;
+    border-radius: 10px;
+    color: white;
+    max-width: 500px;
+  }
+  
+  .contact-form-container {
+    padding: 2rem;
+    flex: 1;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    border-radius: 10px;
+    color: black; /* Ensure text inside the form is readable */
+  }
+  
+  .contact-form-container h4 {
+    color: tomato; /* Title inside form in sync with the theme */
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-form-container input,
+  .contact-form-container textarea {
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 10px;
+    border: 1px solid tomato;
+    border-radius: 5px;
+  }
+  
+  .send-button {
+    margin-top: 1rem;
+    background-color: tomato;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .send-button:hover {
+    background-color: white;
+    color: tomato;
+    transition: 0.3s;
+  }
+  
+  .icons {
+    color: white;
+    font-size: 2rem;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, background-color 0.3s;
+  }
+  
+  .icons:hover {
+    transform: scale(1.2);
+    background-color: white;
+    color: tomato;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0px 5px 10px 15px rgba(255, 99, 71, 0.5);
+  }
+  
+  .social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .social-media a {
+    text-decoration: none;
+  }
+  
+  @media (max-width: 768px) {
+    .touch {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .cont-content,
+    .contact-container {
+      width: 90%;
+    }
+  
+    .contact-container {
+      margin: 20px 0;
+    }
+  }
+  
